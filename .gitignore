@@ -1,3 +1,4 @@
 .env
 *.env
 curso_2_openai/
+chatbot/
